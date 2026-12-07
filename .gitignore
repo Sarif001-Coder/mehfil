@@ -1,0 +1,11 @@
+node_modules/
+.output/
+.vercel/
+.tanstack/
+.wrangler/
+dist/
+.env*
+!.env.example
+.vercel
+MEHFIL_SETUP_GUIDE*.pdf
+MEHFIL_SETUP_GUIDE*.html
