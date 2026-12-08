@@ -212,3 +212,11 @@ A place to pause, listen, and reconnect with music.
 **Welcome to Mehfil.**
 
 *Har dhun ka apna rang.*
+
+---
+
+## 🙋 Author
+https://www.linkedin.com/in/sarif-shaikh
+
+Thank you for checking out,
+If you enjoyed using it, consider giving the repo a ⭐ on GitHub — it really helps support the project 🚆💙
