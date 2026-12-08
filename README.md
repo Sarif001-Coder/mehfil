@@ -188,18 +188,6 @@ npm.cmd run build
 npx vercel --prod
 ```
 
-Configure the same public Supabase environment variables in your Vercel project.
-
-### Deployment Checklist
-
-- [ ] Supabase project configured.
-- [ ] Database migrations applied.
-- [ ] Owner account authorized.
-- [ ] Storage bucket created.
-- [ ] RLS policies configured and tested.
-- [ ] Vercel environment variables configured.
-- [ ] Production deployment verified.
-
 ---
 
 ## 🔐 Security & Access
